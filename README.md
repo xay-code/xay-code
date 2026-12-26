@@ -1,11 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36867500/README.md)
-## Hi there 👋
-
-<!--
-**xay-code/xay-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-# xay-code
-
-我做医学图像配准与分割，也关注视觉语言模型如何根据文字定位图像中的目标。这里放项目代码，论文精读写在 [CSDN · 正经人_x](https://blog.csdn.net/weixin_56653612)。
+论文精读写在 [CSDN · 正经人_x](https://blog.csdn.net/weixin_56653612)。
 
 ## 项目
 
